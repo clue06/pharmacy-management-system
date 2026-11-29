@@ -1,6 +1,6 @@
 # PharmaCare — Pharmacy Management System
 
-A web-based **Pharmacy Management System** built purely with **HTML5, CSS3, and Vanilla JavaScript**. Designed to streamline day-to-day pharmacy workflows—including medicine inventory tracking, expiry alerts, Point of Sale (POS) billing, downloadable HTML receipts, prescription logging, supplier restocking, and CSV financial reporting—without requiring any backend server or external database.
+A web-based **Pharmacy Management System** built purely with **HTML5, CSS3, and Vanilla JavaScript**. Designed to streamline day-to-day pharmacy workflows—including medicine inventory tracking, expiry alerts, Point of Sale (POS) billing, downloadable HTML receipts, prescription logging, supplier restocking, and CSV financial reporting—without requiring any backend server or external database. https://clue06.github.io/pharmacy-management-system/
 
 ---
 
