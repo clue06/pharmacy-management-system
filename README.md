@@ -43,7 +43,7 @@ pharmacy-management-system/
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/pharmacy-management-system.git
+   git clone https://github.com/clue06/pharmacy-management-system.git
    ```
 2. Navigate into the project folder:
    ```bash
@@ -60,7 +60,7 @@ pharmacy-management-system/
 2. Open your repository on GitHub and go to **Settings** → **Pages**.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
 4. Select the `main` branch and `/ (root)` folder, then click **Save**.
-5. Your live site will be published within 1–2 minutes at `https://YOUR_USERNAME.github.io/pharmacy-management-system/`.
+5. Your live site will be published within 1–2 minutes at `https://clue06.github.io/pharmacy-management-system/`.
 
 ---
 
