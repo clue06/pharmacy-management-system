@@ -74,5 +74,5 @@ pharmacy-management-system/
 
 ## Design & Persistence Notes
 
-- All records (inventory, invoices, prescriptions, suppliers, and staff accounts) are stored locally in the browser's `localStorage` under `pms_*` keys, making this ideal for offline/single-terminal demos without a.
+- All records (inventory, invoices, prescriptions, suppliers, and staff accounts) are stored locally in the browser's `localStorage` under `pms_*` keys, making this ideal for offline/single-terminal demos without a backend server.
 - Because there is no server database, passwords are stored in plain `localStorage` for demonstration purposes rather than production authentication.
